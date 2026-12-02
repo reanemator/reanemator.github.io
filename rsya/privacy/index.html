@@ -26,14 +26,14 @@
 <section class="hero">
   <h1 data-lang="ru">Политика конфиденциальности</h1>
   <h1 data-lang="en">Privacy Policy</h1>
-  <p data-lang="ru">Приложение «РСЯ Пульс» для iOS и Android · обновлено 19 ноября 2026 г.</p>
-  <p data-lang="en">“YAN Pulse” app for iOS and Android · last updated November 19, 2026</p>
+  <p data-lang="ru">Приложение «РСЯ Пульс» для iOS и Android · обновлено 2 декабря 2026 г.</p>
+  <p data-lang="en">“YAN Pulse” app for iOS and Android · last updated December 2, 2026</p>
 </section>
 
 <div data-lang="ru">
 <div class="card">
   <h2>Коротко</h2>
-  <p>Разработчик приложения не собирает, не хранит и не получает ваши данные. Ваша статистика РСЯ и ключ доступа хранятся только на устройстве и передаются только в Яндекс. В приложении показывается реклама Рекламной сети Яндекса — рекламный SDK Яндекса получает технические данные устройства, описанные ниже.</p>
+  <p>Приложение получает статистику РСЯ от Яндекса и хранит ключ доступа на устройстве. Статистика, ключ доступа и данные профиля не отправляются разработчику. Ниже описано, какие технические данные могут получать Яндекс при входе через Яндекс ID и рекламный SDK Яндекса.</p>
 </div>
 <div class="card">
   <h2>Кто отвечает за приложение</h2>
@@ -43,7 +43,9 @@
 <div class="card">
   <h2>Какие данные используются</h2>
   <h3>Токен доступа Яндекса</h3>
-  <p>Когда вы подключаете свой кабинет РСЯ, Яндекс выдаёт приложению токен OAuth с доступом на чтение статистики. Токен хранится в защищённом хранилище устройства (Keychain на iOS, зашифрованное хранилище с ключом в Android Keystore на Android) и отправляется только на серверы Яндекса (oauth.yandex.ru, login.yandex.ru, partner.yandex.ru) для получения статистики.</p>
+  <p>Когда вы подключаете свой кабинет РСЯ, Яндекс выдаёт приложению токен OAuth с доступом на чтение статистики. Токен хранится в защищённом хранилище устройства (Keychain на iOS, зашифрованное хранилище с ключом в Android Keystore на Android) и отправляется только на серверы Яндекса для получения данных профиля и статистики.</p>
+  <h3>Подключение кабинета через Яндекс ID на iOS</h3>
+  <p>Начиная с версии 1.3 приложение подключает кабинет через Yandex Login SDK. При входе через браузер SDK передаёт Яндексу технические параметры авторизации: платформу, производителя, модель и имя устройства, доступное приложению, идентификатор и версию приложения и, если он доступен, идентификатор устройства для поставщика (IDFV). Обработку этих данных описывает <a href="https://yandex.ru/legal/confidential/" rel="noopener">политика конфиденциальности Яндекса</a>.</p>
   <h3>Данные профиля</h3>
   <p>Логин, имя, адрес электронной почты и аватар загружаются из Яндекса, чтобы показать, какой кабинет подключён. Они хранятся только на устройстве.</p>
   <h3>Статистика Рекламной сети</h3>
@@ -97,7 +99,7 @@
 <div data-lang="en">
 <div class="card">
   <h2>In short</h2>
-  <p>The developer does not collect, store or receive your data. Your YAN statistics and access key are stored only on the device and sent only to Yandex. The app shows Yandex Advertising Network ads — the Yandex ads SDK receives the technical device data described below.</p>
+  <p>The app retrieves YAN statistics from Yandex and stores the access token on your device. Statistics, the access token and profile data are not sent to the developer. The sections below describe the technical data that Yandex may receive through Yandex ID sign-in and its advertising SDK.</p>
 </div>
 <div class="card">
   <h2>Who is responsible</h2>
@@ -107,7 +109,9 @@
 <div class="card">
   <h2>Data the app uses</h2>
   <h3>Yandex access token</h3>
-  <p>When you connect your YAN data, Yandex issues the app an OAuth token with read-only access to statistics. The token is kept in the device secure storage (Keychain on iOS, encrypted storage backed by Android Keystore on Android) and is sent only to Yandex servers (oauth.yandex.ru, login.yandex.ru, partner.yandex.ru) to fetch statistics.</p>
+  <p>When you connect your YAN data, Yandex issues the app an OAuth token with read-only access to statistics. The token is kept in the device secure storage (Keychain on iOS, encrypted storage backed by Android Keystore on Android) and is sent only to Yandex servers to retrieve profile data and statistics.</p>
+  <h3>Connecting a YAN account with Yandex ID on iOS</h3>
+  <p>Starting with version 1.3, the app uses the Yandex Login SDK to connect a YAN account. During web authorization, the SDK sends technical information to Yandex: the platform, manufacturer, device model and device name available to the app, app identifier and version, and, when available, the device’s identifier for vendor (IDFV). The <a href="https://yandex.com/legal/confidential/" rel="noopener">Yandex Privacy Policy</a> describes how Yandex processes this data.</p>
   <h3>Profile data</h3>
   <p>Your login, name, email address and avatar are loaded from Yandex to show which source is connected. They are stored on the device only.</p>
   <h3>Advertising Network statistics</h3>
